@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical English Programme | Iris Academy</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7fafc;
+            color: #1f2937;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        /* ===== HERO ===== */
+        .hero {
+            background: linear-gradient(rgba(0, 74, 173, 0.75), rgba(0, 74, 173, 0.75)),
+            url("https://images.unsplash.com/photo-1580281657521-6c0f7e68a7d8") center/cover no-repeat;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .cta-btn {
+            display: inline-block;
+            margin-top: 30px;
+            background-color: #10b981;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 30px;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .cta-btn:hover {
+            background-color: #059669;
+        }
+
+        /* ===== SECTION ===== */
+        section {
+            padding: 70px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            color: #004aad;
+        }
+
+        /* ===== ABOUT ===== */
+        .about {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            border-radius: 16px;
+        }
+
+        /* ===== MODULES ===== */
+        .modules {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .module-card {
+            background: white;
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .module-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .module-card h3 {
+            color: #004aad;
+            margin-bottom: 10px;
+        }
+
+        .active {
+            border-left: 6px solid #10b981;
+        }
+
+        .coming {
+            opacity: 0.6;
+        }
+
+        .module-card a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #10b981;
+            font-weight: 600;
+        }
+
+        /* ===== AUDIO ===== */
+        .audio-section {
+            background-color: #eef5ff;
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .audio-links a {
+            display: block;
+            margin: 12px 0;
+            font-weight: 600;
+            color: #004aad;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background-color: #004aad;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        footer p {
+            font-size: 0.9rem;
+        }
+
+        @media(max-width: 768px) {
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<div class="hero">
+    <h1>Medical English Programme</h1>
+    <p>
+        A professional English programme designed for medical students, healthcare professionals,
+        and researchers who want to communicate confidently in clinical and academic settings.
+    </p>
+    <a href="https://irisacademy-dz.github.io/medical-English/" class="cta-btn">
+        View Full Curriculum
+    </a>
+</div>
+
+<!-- ABOUT -->
+<section>
+    <h2>About the Programme</h2>
+    <div class="about">
+        <div>
+            <p>
+                The Medical English Programme at <strong>Iris Academy</strong> focuses on real clinical
+                communication, medical terminology, patient interaction, and academic English.
+                The course is structured into <strong>7 progressive modules</strong>, combining
+                theory, practice, and audio-based listening activities.
+            </p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1600959907703-c4f4c78ec35f" alt="Medical Team">
+    </div>
+</section>
+
+<!-- MODULES -->
+<section>
+    <h2>Course Modules</h2>
+    <div class="modules">
+
+        <div class="module-card active">
+            <h3>Module 1 – Foundations of Medical English</h3>
+            <p>Core vocabulary, patient interaction, and essential medical communication.</p>
+            <a href="https://irisacademy-dz.github.io/module-01-med-English/">Access Module 1 →</a>
+        </div>
+
+        <div class="module-card coming">
+            <h3>Module 2 – Clinical Communication</h3>
+            <p>Coming soon</p>
+        </div>
+
+        <div class="module-card coming">
+            <h3>Module 3 – Medical Documentation</h3>
+            <p>Coming soon</p>
+        </div>
+
+        <div class="module-card coming">
+            <h3>Module 4 – Hospital English</h3>
+            <p>Coming soon</p>
+        </div>
+
+        <div class="module-card coming">
+            <h3>Module 5 – Research & Academic English</h3>
+            <p>Coming soon</p>
+        </div>
+
+        <div class="module-card coming">
+            <h3>Module 6 – Ethics & Case Discussions</h3>
+            <p>Coming soon</p>
+        </div>
+
+        <div class="module-card coming">
+            <h3>Module 7 – Advanced Medical Communication</h3>
+            <p>Coming soon</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- AUDIO -->
+<section>
+    <h2>Module 1 – Audio Practice</h2>
+    <div class="audio-section">
+        <p>Improve your listening and pronunciation skills with real medical English audio materials.</p>
+        <div class="audio-links">
+            <a href="https://irisacademy-dz.github.io/audio-01-module-01/">🎧 Audio 01 – Module 1</a>
+            <a href="https://irisacademy-dz.github.io/audio-02-module-01/">🎧 Audio 02 – Module 1</a>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <p>© 2026 Iris Academy – Medical English Programme</p>
+    <p>Professional English for Healthcare & Medicine</p>
+</footer>
+
+</body>
+</html>
